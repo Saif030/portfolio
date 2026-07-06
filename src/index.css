@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0B0D10;
+  color: #E9EDF1;
+  font-family: 'Inter', sans-serif;
+}
+
+::selection {
+  background: #7C9CFF;
+  color: #0B0D10;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0B0D10;
+}
+::-webkit-scrollbar-thumb {
+  background: #262B33;
+  border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2A2F37;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(124,156,255,0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(124,156,255,0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.node-glow {
+  box-shadow: 0 0 0 3px rgba(124,156,255,0.12), 0 0 24px rgba(124,156,255,0.25);
+}
