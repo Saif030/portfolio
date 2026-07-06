@@ -74,7 +74,7 @@ export default function Projects() {
       <div className="mx-auto max-w-5xl">
         <SectionLabel index="04" label="Projects" />
         <div className="mb-2 flex items-center gap-4">
-          <h2 className="font-display text-3xl font-semibold text-text sm:text-4xl">
+          <h2 className="font-display text-2xl sm:text-3xl font-semibold">
             Products, shipped
           </h2>
           <img src={gif5} alt="Projects" className="h-20 w-20" />
