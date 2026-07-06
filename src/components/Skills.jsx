@@ -1,5 +1,6 @@
 import SectionLabel from "./SectionLabel";
 import { TechIcon } from "./icons";
+import gif4 from "../assets/gif4.gif";
 
 const groups = [
   { label: "Languages", items: ["JavaScript", "Python", "C"] },
@@ -21,9 +22,12 @@ export default function Skills() {
     <section id="skills" className="relative border-t border-border px-6 py-24">
       <div className="mx-auto max-w-5xl">
         <SectionLabel index="03" label="Skills" />
-        <h2 className="mb-10 font-display text-3xl font-semibold text-text sm:text-4xl">
-          The stack
-        </h2>
+        <div className="flex items-center gap-4 mb-4">
+          <h2 className="font-display text-3xl font-semibold text-text sm:text-4xl">
+            The stack
+          </h2>
+          <img src={gif4} alt="Skills" className="h-20 w-20" />
+        </div>
 
         <div className="grid gap-5 sm:grid-cols-2">
           {groups.map((g) => (

@@ -1,6 +1,7 @@
 import SectionLabel from "./SectionLabel";
 import { ArrowUpRight } from "lucide-react";
 import { TechIcon } from "./icons";
+import gif5 from "../assets/gif5.gif";
 
 const projects = [
   {
@@ -72,10 +73,13 @@ export default function Projects() {
     <section id="projects" className="relative border-t border-border px-6 py-24">
       <div className="mx-auto max-w-5xl">
         <SectionLabel index="04" label="Projects" />
-        <h2 className="mb-2 font-display text-3xl font-semibold text-text sm:text-4xl">
-          Products, shipped
-        </h2>
-        <p className="mb-10 max-w-xl text-muted">
+        <div className="mb-2 flex items-center gap-4">
+          <h2 className="font-display text-3xl font-semibold text-text sm:text-4xl">
+            Products, shipped
+          </h2>
+          <img src={gif5} alt="Projects" className="h-20 w-20" />
+        </div>
+        <p className="mb-6 max-w-xl text-muted">
           Five production SaaS applications, built solo end to end.
         </p>
 
