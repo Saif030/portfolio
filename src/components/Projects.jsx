@@ -4,6 +4,19 @@ import { TechIcon } from "./icons";
 import gif5 from "../assets/gif5.gif";
 
 const projects = [
+    {
+    name: "what.cook",
+    tagline: "AI-Powered Cooking Platform",
+    url: "https://what-cooks.vercel.app",
+    stack: ["React 19", "Node.js", "Express", "OpenAI API","Appwrite"],
+    points: [
+      "AI-powered recipe generation with step-by-step cooking instructions",
+      "Comprehensive nutritional information display (calories, protein, carbs, fat)",
+      "Smart recipe categorization system for dietary preferences.",
+      "Real-time ingredient processing and recipe matching.",
+    ],
+    accent: "accent",
+  },
   {
     name: "what.ai",
     tagline: "AI-Powered Productivity Platform",
